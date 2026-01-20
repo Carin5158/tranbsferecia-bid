@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олон улсын шилжүүлэг</title>
+    <link rel="shortcut icon" href="img/logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+      <div class="logo">
+        <a href="index.html"><span>Олон улсын</span> шилжүүлэг</a>
+    </div>
+    <ul class="menu" >
+      <li><a href="index.html">Гэр</a></li>
+      <li><a href="index1.html">Төлбөр</a></li>
+  </ul>
+        <i class="fa-solid fa-bars"></i>
+    </nav>
+
+    <div class="code-section">
+      <input type="text" id="codeInput" placeholder="Кодоо оруулна уу" />
+      <button style="background: green; color: #fff; text-transform:  uppercase;" onclick="validerAcces()">Баталгаажуулахын тулд</button>
+      <div id="loader"></div>
+      <p id="message"></p>
+      </div>
+      
+    
+      <footer>
+        <p>Олон улсын шилжүүлэг</p>
+        <p>Бүх эрх хуулиар хамгаалагдсан</p>
+    </footer>
+
+
+    <script>
+      function validerAcces() {
+        const code = document.getElementById("codeInput").value;
+        const loader = document.getElementById("loader");
+        const message = document.getElementById("message");
+        const lien = localStorage.getItem("lien_vise");
+  
+        message.textContent = "";
+        loader.style.display = "none";
+  
+        if (code === "892403") {
+          message.style.color = "green";
+          message.textContent = "Зөв код, дахин чиглүүлэлт хийгдэж байна...";
+          loader.style.display = "block";
+  
+          setTimeout(() => {
+            window.location.href = lien || "index.html"; // redirection vers le lien ou retour à l'accueil
+          }, 2000);
+        } else {
+          message.style.color = "red";
+          message.textContent = "Буруу код.";
+        }
+      }
+    </script>
+    <script>
+      const menu = document.querySelector('.menu');
+const FB = document.querySelector('.fa-bars');
+
+FB.addEventListener('click', () => {
+   menu.classList.toggle('show'); // sans le point ici
+});
+
+     </script>
+</body>
+</html>

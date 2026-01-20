@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Succès - Олон улсын шилжүүлэг</title>
+  <link rel="shortcut icon" href="img/logo.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barre de navigation -->
+  <nav>
+    <div class="logo">
+      <a href="index.html"><span>Олон улсын</span> шилжүүлэг</a>
+    </div>
+    <ul class="menu">
+      <li><a href="index.html">Гэр</a></li>
+      <li><a href="name.html">Төлбөр</a></li>
+    </ul>
+    <i class="fa-solid fa-bars"></i>
+  </nav>
+
+  <!-- Section principale de succès --> <br>
+   <br><br>
+  <section class="dashboard">
+    <h2>Таны дансны удирдлага</h2>
+    <div class="account-info">
+      <div class="balance">
+        <h3>Тэнцэл</h3>
+        <p class="amount">₮ 0.00</p>
+      </div>
+      <div class="status">
+        <h3>Төлөв</h3>
+        <p>Таны данс хэдхэн хормын дараа идэвхжих болно.</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button disabled>Мөнгө шилжүүлэх</button>
+      <button disabled>Гүйлгээний түүх</button>
+    </div>
+  </section><br><br><br>
+  
+
+  <!-- Pied de page -->
+  <footer>
+    <p>Олон улсын шилжүүлэг</p>
+    <p>Бүх эрх хуулиар хамгаалагдсан</p>
+  </footer>
+
+
+
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const montant = localStorage.getItem('montant') || '0.00';
+    const amountDisplay = document.querySelector('.amount');
+    amountDisplay.textContent = '₮ ' + parseFloat(montant).toLocaleString('fr-FR', {minimumFractionDigits: 2});
+  });
+
+  
+</script>
+
+</body>
+</html>

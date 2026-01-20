@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олон улсын шилжүүлэг</title>
+    <link rel="shortcut icon" href="img/logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+
+        <div class="logo">
+            <a href="index.html"><span>Олон улсын</span> шилжүүлэг</a>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html">Гэр</a></li>
+            <li><a href="name.html">Төлбөр</a></li>
+            <!-- <li><a href="https://www.facebook.com/profile.php?id=61574060348127"><i class="fa-brands fa-facebook"></i></a></li> -->
+
+        </ul>
+        <i class="fa-solid fa-bars"></i>
+    </nav>
+
+    <div class="index-section1">
+        <div class="content">
+            <p>Буцаан олгогдохгүй санхүүгийн компанитай холбогдож байгаад баярлалаа
+                Та санхүүжилт авахад бэлэн үү?
+            </p>
+            <a href="name.html">Тиймээ</a>
+            <a href="#">Үгүй</a>
+        </div>
+    </div>
+
+    <!-- 🔹 SECTION IMAGES DE LUXE -->
+    <section class="luxury-gallery">
+        <h2>Манай банкууд</h2>
+        <div class="luxury-images">
+            <img src="img/1.jpg" alt="Люкс машин">
+            <img src="img/2.jpg" alt="Тансаг байшин">
+            <img src="img/3.jpg" alt="Амралтын арал">
+            <img src="img/4.jpg" alt="Бизнес ангийн аялал">
+        </div>
+    </section>
+
+
+    <!-- 🔹 SECTION TÉMOIGNAGES -->
+    <section class="testimonials">
+        <h2>Сэтгэл ханамжтай үйлчлүүлэгчид</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <img src="img/t1.jpg" alt="Хэрэглэгч 1">
+                <p>“Би маш хурдан, найдвартай үйлчилгээ авсан. Баярлалаа!”</p>
+                <strong>Наран</strong>
+            </div>
+            <div class="testimonial">
+                <img src="img/t6.jpg" alt="Хэрэглэгч 2">
+                <p>“Энэ системийг ашиглаад гүйлгээ хийхэд амархан байсан.”</p>
+                <strong>Болормаа</strong>
+            </div>
+            <div class="testimonial">
+                <img src="img/t7.jpg" alt="Хэрэглэгч 3">
+                <p>“Хамгийн найдвартай платформ! Хэзээ ч асуудал гарч байгаагүй.”</p>
+                <strong>Мөнхтуяа</strong>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <footer>
+        <p>Олон улсын шилжүүлэг</p>
+        <p>Бүх эрх хуулиар хамгаалагдсан</p>
+    </footer>
+
+    <script>
+        const menu = document.querySelector('.menu');
+        const FB = document.querySelector('.fa-bars');
+        FB.addEventListener('click', () => {
+            menu.classList.toggle('show');
+        });
+    </script>
+
+</body>
+</html>
